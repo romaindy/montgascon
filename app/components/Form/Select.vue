@@ -20,6 +20,7 @@ const model = defineModel<string | null>();
           class="select"
           :placeholder="label"
           :options="options"
+          :searchable="false"
         />
       </label>
     </div>
