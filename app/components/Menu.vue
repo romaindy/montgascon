@@ -109,7 +109,7 @@ watch(
           <img
             :key="currentItem?.image?.url || 'empty'"
             :src="currentItem?.image?.url"
-            :srcset="currentItem?.image?.srcset"
+            :srcset="currentItem?.image?.srcset || undefined"
             sizes="50vw"
             class="absolute inset-0 h-full w-full object-cover"
           >

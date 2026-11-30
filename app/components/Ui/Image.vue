@@ -12,7 +12,7 @@ defineProps<{
 <template>
   <img
     :src="image.src"
-    :srcset="image.srcset"
+    :srcset="image.srcset || undefined"
     :alt="image.alt"
     :sizes="sizes"
   >
